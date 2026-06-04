@@ -22,10 +22,9 @@
   .wrap{max-width:720px; margin:0 auto; padding:40px 22px 80px}
   .brand{display:flex; align-items:center; gap:14px; margin-bottom:28px}
   .brand .mark{
-    width:52px; height:52px; border-radius:13px; background:var(--accent);
-    display:flex; align-items:center; justify-content:center; flex:0 0 auto;
+    width:56px; height:56px; border-radius:14px; flex:0 0 auto;
+    box-shadow:0 2px 10px rgba(58,46,30,.14);
   }
-  .brand .mark svg{width:34px; height:34px}
   .brand .name{font-family:'Fraunces',serif; font-weight:700; font-size:30px; color:var(--text); line-height:1}
   .brand .kicker{color:var(--muted); font-size:13px; margin-top:3px}
   h1{font-family:'Fraunces',serif; font-weight:700; font-size:34px; margin:.2em 0 .1em}
@@ -48,11 +47,7 @@
 <div class="wrap">
 
   <div class="brand">
-    <span class="mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M5,6 V16 M5,11.5 H8.5 M8.5,11.5 V16 M9,10 H15 M12,10 V16 M10,16 H14 M19,6 V16 M19,11.5 H15.5 M15.5,11.5 V16"/>
-      </svg>
-    </span>
+    <img class="mark" src="icon.png" alt="Fiskos icon" width="56" height="56">
     <span>
       <div class="name">Fiskos</div>
       <div class="kicker">Private, offline-first space for your people</div>
